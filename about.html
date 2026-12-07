@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="dashboard">
+  <meta name="design-style" content="showroom">
+  <title>TechCampus Services — Student Services Marketplace</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@100..900&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+<header class="site-header">
+    <div class="header-inner">
+      <button type="button" class="brand-btn" onclick="navigateTo('home')" aria-label="TechCampus Services Home">
+        <span class="brand-mark" aria-hidden="true">
+          <i data-lucide="layers" style="width:18px;height:18px;"></i>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">TechCampus Market</span>
+          <span class="brand-sub">Student Services Marketplace</span>
+        </span>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary pages">
+        <a href="index.html" class="nav-link" data-page="home">Home</a>
+        <a href="services.html" class="nav-link" data-page="services">Services</a>
+        <a href="details.html" class="nav-link" data-page="details">Service Details</a>
+        <a href="request.html" class="nav-link" data-page="request">Request</a>
+        <a href="add-service.html" class="nav-link" data-page="add-service">Add Service</a>
+        <a href="categories.html" class="nav-link" data-page="categories">Categories</a>
+        <a href="about.html" class="nav-link" data-page="about">About</a>
+        <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div id="header-auth-area" class="header-actions"></div>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <i data-lucide="menu" style="width:20px;height:20px;" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <div class="mobile-nav-grid">
+        <a href="index.html" class="nav-link" data-page="home">1. Home</a>
+        <a href="services.html" class="nav-link" data-page="services">2. Services</a>
+        <a href="details.html" class="nav-link" data-page="details">3. Service Details</a>
+        <a href="request.html" class="nav-link" data-page="request">4. Request Service</a>
+        <a href="add-service.html" class="nav-link" data-page="add-service">5. Add Service</a>
+        <a href="categories.html" class="nav-link" data-page="categories">6. Categories</a>
+        <a href="about.html" class="nav-link" data-page="about">7. About Us</a>
+        <a href="contact.html" class="nav-link" data-page="contact">8. Contact Us</a>
+        <a href="login.html" class="nav-link" data-page="login">9. Login</a>
+        <a href="register.html" class="nav-link" data-page="register">10. Register</a>
+      </div>
+    </div>
+  </header>
+  <main class="page-grid" id="main-content">
+<section id="view-about" class="view-section active" aria-labelledby="about-title">
+      <div class="headline-stack" style="padding-block: var(--space-lg);">
+        <p class="eyebrow">Built by technology students</p>
+        <h1 id="about-title">Empowering Peer Learning Across Campus</h1>
+        <p class="lede">
+          TechCampus Market connects students in the Faculty of Industrial Technology and Energy with trusted classmates for tutoring, design, engineering drafting, coding, and printing.
+        </p>
+      </div>
+
+      <div class="kpi-grid" style="margin-bottom: var(--space-xl);">
+        <div class="tile figure">
+          <div class="label">Academic focus</div>
+          <div class="value">100%</div>
+          <div class="caption">Student-led peer marketplace</div>
+        </div>
+        <div class="tile figure">
+          <div class="label">Course specification</div>
+          <div class="value">10 Pages</div>
+          <div class="caption">Web Development I — Project 2</div>
+        </div>
+        <div class="tile figure">
+          <div class="label">Supported departments</div>
+          <div class="value">4+</div>
+          <div class="caption">IT, Mechatronics, Electronics, Energy</div>
+        </div>
+      </div>
+
+      <div class="two-col-even" style="margin-bottom: var(--space-xl);">
+        <div class="tile">
+          <p class="eyebrow">Our mission</p>
+          <h2 class="section-heading" style="margin-bottom: var(--space-md);">Practical skills, fair peer pricing</h2>
+          <p style="color: var(--on-surface-variant); margin: 0 0 var(--space-md);">
+            Technological university students build real-world skills every semester — from responsive web interfaces and CAD schematics to academic layout and PCB prototyping. Yet finding reliable help before lab deadlines often relies on scattered group chats.
+          </p>
+          <p style="color: var(--on-surface-variant); margin: 0;">
+            This marketplace organizes student capabilities into a structured, searchable directory with clear deliverables, transparent student rates, and direct campus handoff.
+          </p>
+        </div>
+
+        <div class="tile">
+          <p class="eyebrow">How it works</p>
+          <h2 class="section-heading" style="margin-bottom: var(--space-md);">Three steps from search to delivery</h2>
+          <ul class="check-list">
+            <li>
+              <i data-lucide="search" class="check-icon" style="width:18px;height:18px;color:var(--primary);" aria-hidden="true"></i>
+              <span><strong>1. Search &amp; Compare:</strong> Filter services by discipline, keyword, rating, and student budget.</span>
+            </li>
+            <li>
+              <i data-lucide="clipboard-check" class="check-icon" style="width:18px;height:18px;color:var(--primary);" aria-hidden="true"></i>
+              <span><strong>2. Book with Clarity:</strong> Submit a validated service request with your deadline and quantity.</span>
+            </li>
+            <li>
+              <i data-lucide="users" class="check-icon" style="width:18px;height:18px;color:var(--primary);" aria-hidden="true"></i>
+              <span><strong>3. Campus or Online Handoff:</strong> Meet at the library, engineering lab, or collaborate online.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="band alt">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">Course project context</p>
+            <h2 class="section-heading">Web Development I — Project 2 Architecture</h2>
+            <p class="section-sub">Designed for the Information Technology Department (Second Level), Faculty of Industrial Technology and Energy, Borg El Arab Technological University — Course Instructor: Dr. Ashraf Abdelaziz.</p>
+          </div>
+          <button type="button" class="btn btn-primary" onclick="navigateTo('services')">Explore Marketplace</button>
+        </div>
+        <table class="clean-table" aria-label="Marketplace architecture summary">
+          <thead>
+            <tr>
+              <th>Requirement</th>
+              <th>Implementation in TechCampus Market</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>10+ Distinct Navigable Pages</td>
+              <td>Home, Services, Details, Request, Add Service, Categories, About, Contact, Login, Register</td>
+              <td><span class="chip">Implemented</span></td>
+            </tr>
+            <tr>
+              <td>Search &amp; Category Filtering</td>
+              <td>Live keyword search, 6 category chips, price and rating sorting</td>
+              <td><span class="chip">Implemented</span></td>
+            </tr>
+            <tr>
+              <td>Validated Forms &amp; Feedback</td>
+              <td>Inline field validation and request confirmation modal across all 5 forms</td>
+              <td><span class="chip">Implemented</span></td>
+            </tr>
+            <tr>
+              <td>Responsive Layout</td>
+              <td>Fluid CSS grid, container-queried cards, and mobile navigation drawer</td>
+              <td><span class="chip">Implemented</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+<!-- Site Footer with All 10 Pages -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+          <span class="brand-mark" aria-hidden="true">
+            <i data-lucide="layers" style="width:18px;height:18px;"></i>
+          </span>
+          <span class="brand-name">TechCampus Market</span>
+        </div>
+        <p style="color: var(--on-surface-variant); font-size: 0.875rem; max-width: 38ch; margin: 0 0 var(--space-md);">
+          Peer-to-peer Student Services Marketplace built according to the Web Development I (Project 2) specification for technology students.
+        </p>
+        <button type="button" class="btn btn-secondary btn-sm" id="reset-workspace-btn" onclick="resetDemoWorkspace(this)">Reset saved demo data</button>
+      </div>
+
+      <div class="footer-col">
+        <h4>Marketplace</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link-btn">1. Home Page</a></li>
+          <li><a href="services.html" class="footer-link-btn">2. Services List &amp; Search</a></li>
+          <li><a href="details.html" class="footer-link-btn">3. Service Details</a></li>
+          <li><a href="categories.html" class="footer-link-btn">6. Categories</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Actions</h4>
+        <ul class="footer-links">
+          <li><a href="request.html" class="footer-link-btn">4. Request a Service</a></li>
+          <li><a href="add-service.html" class="footer-link-btn">5. Add a Service</a></li>
+          <li><a href="about.html" class="footer-link-btn">7. About Us</a></li>
+          <li><a href="contact.html" class="footer-link-btn">8. Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Student Account</h4>
+        <ul class="footer-links">
+          <li><a href="login.html" class="footer-link-btn">9. Student Login</a></li>
+          <li><a href="register.html" class="footer-link-btn">10. Student Register</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Course reference: Web Development I — Information Technology Department, Second Level, Borg El Arab Technological University (Dr. Ashraf Abdelaziz).</span>
+      <span>10-Page Interactive Marketplace Demo</span>
+    </div>
+  </footer>
+
+  <api-shim></api-shim>
+
+  <script src="app.js"></script>
+</body>
+</html>
